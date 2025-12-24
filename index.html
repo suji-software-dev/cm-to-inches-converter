@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset = "UTF-8">
+<meta name = "viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="style.css">
+<title>cm to Inches </title>
+</head>
+<body>
+<div class="box">
+<div class="heading">
+<h1>cm to inches </h1>
+</div>
+<div class="input">
+<input type="text" id="lengthincm" placeholder="Enter the Length" required>
+</div>
+<div class="input">
+<input type="button" value="submit" onclick="convert()">
+</div>
+<div class="result" id="result">
+</div>
+</div>
+<script>
+function convert () {
+const cmValue = Number (document.getElementById("lengthincm").value)
+const inchvalue = cmValue/2.54
+const result = document.getElementById("result")
+result.innerHTML = inchvalue.toFixed(2) + " Inches "
+}
+</script>
+</body>
+</html>
